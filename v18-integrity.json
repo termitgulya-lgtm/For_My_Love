@@ -1,0 +1,24 @@
+{
+  "source": "For_My_Love_V18 (3).html",
+  "source_sha256": "7498a4a5ce4cb091eda1be977f4994927dd013206ddb5fef5b2158847e7fa504",
+  "model_sha256": "cd1dfee0710b2f73c4910942fba2a90c3c3449742f7926aa96210b9ba069205c",
+  "phrases_sha256": "0275bad9432eef8e7969aa8ab57da2f0193594abe8eaaa70f5bc435ea52e803e",
+  "voice_bank_sha256": "9fd0aa7556eea76d0ed2eb416369dcfe7455dac22b3b640897bdd229a4a27252",
+  "phrases": 300,
+  "voice_recordings": 31,
+  "animations": 16,
+  "bones": 50,
+  "morphs": [
+    "MouthOpen",
+    "MouthRound",
+    "MouthWide",
+    "MouthPress",
+    "Smile",
+    "Sad",
+    "Blink",
+    "LookLeft",
+    "LookRight",
+    "LookUp",
+    "LookDown"
+  ]
+}

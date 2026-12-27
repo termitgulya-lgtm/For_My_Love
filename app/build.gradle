@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.formylove.anton'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+
+    defaultConfig {
+        applicationId 'com.formylove.anton'
+        minSdk 26
+        // Keep the Android status/navigation bars visible by default.
+        targetSdk 34
+        versionCode 18
+        versionName '18.0'
+    }
+
+    buildTypes {
+        debug {
+            // Gradle supplies its standard debug signature (no credentials needed).
+            debuggable true
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources {
+        // WebView streams the binary model directly from the APK.
+        noCompress += ['glb']
+    }
+}
